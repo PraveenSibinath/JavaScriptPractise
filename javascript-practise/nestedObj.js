@@ -1,0 +1,16 @@
+let company = {
+  name: "TechCorp",
+  location: "San Francisco",
+  departments: {
+    engineering: {
+      head: "John Doe",
+      employees: 50,
+    },
+    marketing: {
+      head: "Jane Smith",
+      employees: 30,
+    },
+  },
+};
+
+console.log(company.departments.marketing);
